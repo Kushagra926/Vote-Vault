@@ -144,9 +144,9 @@ The architecture follows a clean modular pattern inspired by enterprise backend 
 
 ## Installation
 
-git clone https://github.com/Kushagra926/Vote-Vault.git
-cd VoteVault
-npm install
+- git clone https://github.com/Kushagra926/Vote-Vault.git
+- cd VoteVault
+- npm install
 
 ---
 
